@@ -1,0 +1,18 @@
+name = "wantong-driving-api"
+main = "src/worker.js"
+compatibility_date = "2024-01-01"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "wantong-driving-test"
+database_id = "fb7d93b1-812b-459c-aaf6-87d35eb09186"
+
+# KV Cache (optional, for sessions)
+# [[kv_namespaces]]
+# binding = "CACHE"
+# id = "xxx"
+
+[vars]
+ENVIRONMENT = "production"
+JWT_SECRET = "wantong-jiakao-secret-key-2026"
